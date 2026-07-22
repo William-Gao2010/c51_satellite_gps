@@ -1,0 +1,38 @@
+# 编译过程产生的中间文件与目标文件
+*.o
+*.obj
+*.lst
+*.m51
+*.hex
+*.bin
+*.elf
+*.d
+*.crf
+*.i
+*.lnp
+*.build_log.htm
+*.exe
+*.ilk
+*.pdb
+
+# IDE 与工程个人缓存配置文件
+*.uvgui.*
+*.uvopt.*
+*.uvguix.*
+*.bak
+*.dep
+*.user
+*.suo
+
+# 忽略临时构建目录与虚拟环境
+Listings/
+Objects/
+Build/
+Output/
+x64/
+Debug/
+Release/
+.venv/
+.vscode/
+.idea/
+__pycache__/
